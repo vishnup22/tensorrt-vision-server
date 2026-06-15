@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+*.o
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+*.whl
+
+# TensorRT / model artifacts
+model/*.engine
+model/*.onnx
+model/*.pth
+model/data/
+model/calibration_data/
+benchmark/results.json
+benchmark/accuracy_results.json
+benchmark/plots/
+
+# Env
+.env
+*.env
